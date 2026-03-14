@@ -1,0 +1,67 @@
+/*全体のベース設定*/
+body {
+    width: 850px;
+    background-color: #f9f9f9;
+    color: #333;
+    margin: 0 auto;
+    padding: 0;
+}
+
+/*ヘッダー*/
+header {
+    width: 850px;
+    height: 80px;
+    background-color: #ffff00;
+    color: #333;
+    text-align: center;
+    line-height: 80px;
+}
+
+/*navとmainを横並びにする*/
+.wrapper {
+    display: flex;
+    width: 850px;
+}
+
+/*サイドバー*/
+nav {
+    width: 350px;
+    height: 350px;
+    background: #90ee90;
+    padding-bottom: 40px;
+}
+
+nav li a {
+    display: block;
+    width: 100%;
+    text-align: left;
+}
+
+/*メイン*/
+main {
+    width:850px;
+    height: 350px;
+    background-color: #faebd7;
+    padding: 20px;
+}
+
+main table {
+    width: 450px;
+    margin: 0 auto;
+    margin-top: 20px;
+}
+
+
+/*ボタン*/
+.btn-area {
+    text-align: right;
+    margin-top: 10px;
+    padding-right: 65px;
+}
+
+/*フッター*/
+footer {
+    width: 850;
+    height: 60px;
+    background-color:#d3d3d3;
+}
